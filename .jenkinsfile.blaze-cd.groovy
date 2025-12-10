@@ -8,7 +8,7 @@ lock(label: 'hpse-build-pipeline', quantity: 1) {
                 architecture: 'x86_64',
                 promoteImages: false,
                 useAnalysisSonarQube: true,
-                sonarQube: [
+                so sonarQube: [ 
                         useCIO: true,
                         failOnQualityGate: true
                 ],
